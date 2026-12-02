@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { RefreshCw, Home, AlertTriangle } from 'lucide-svelte';
+	import { RefreshCw, Home, AlertTriangle } from '@lucide/svelte';
 
 	interface Props {
 		onretry: () => void;

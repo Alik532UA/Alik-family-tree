@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import { Home, ArrowLeft } from 'lucide-svelte';
+	import { Home, ArrowLeft } from '@lucide/svelte';
 
 	let status = $derived(page.status || 404);
 	let is404 = $derived(status === 404);
