@@ -24,9 +24,9 @@
 
 <footer class="site-footer">
 	<div class="footer-left">
-		<span class="footer-meta"
-			>Архів родини: <strong>183 особи</strong> • <strong>8 поколінь</strong> • версія 2023.02.05</span
-		>
+		<span class="footer-meta">
+			Архів родини: <strong>183 особи</strong> • <strong>8 поколінь</strong> • версія 2023.02.05
+		</span>
 	</div>
 
 	<div class="footer-center">
@@ -49,10 +49,11 @@
 				fill="none"
 				stroke="currentColor"
 				stroke-width="2"
-				><rect width="20" height="16" x="2" y="4" rx="2" /><path
-					d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"
-				/></svg
 			>
+				<rect width="20" height="16" x="2" y="4" rx="2" /><path
+					d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"
+				/>
+			</svg>
 			<span>{contactEmail}</span>
 		</button>
 	</div>

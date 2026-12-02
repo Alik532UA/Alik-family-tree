@@ -24,13 +24,13 @@
 				: 'Виникла проблема під час завантаження генеалогічного дерева. Спробуйте оновити сторінку.'}
 		</p>
 		<div class="error-actions">
-			<a href={resolve('/')} class="btn btn-primary"
-				><Home size={18} /> <span>На головне дерево</span></a
-			>
+			<a href={resolve('/')} class="btn btn-primary">
+				<Home size={18} /> <span>На головне дерево</span>
+			</a>
 
-			<button type="button" class="btn btn-secondary" onclick={() => history.back()}
-				><ArrowLeft size={18} /> <span>Назад</span></button
-			>
+			<button type="button" class="btn btn-secondary" onclick={() => history.back()}>
+				<ArrowLeft size={18} /> <span>Назад</span>
+			</button>
 		</div>
 	</div>
 </div>

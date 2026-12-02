@@ -39,27 +39,33 @@
 		</a>
 
 		<nav class="nav-links" aria-label="Головна навігація">
-			<a href={resolve('/')} class="nav-link" class:active={page.url.pathname === resolve('/')}
-				>Древо</a
-			>
+			<a href={resolve('/')} class="nav-link" class:active={page.url.pathname === resolve('/')}>
+				Древо
+			</a>
 
 			<a
 				href={resolve('/directory')}
 				class="nav-link"
-				class:active={page.url.pathname === resolve('/directory')}>Каталог</a
+				class:active={page.url.pathname === resolve('/directory')}
 			>
+				Каталог
+			</a>
 
 			<a
 				href={resolve('/stats')}
 				class="nav-link"
-				class:active={page.url.pathname === resolve('/stats')}>Статистика</a
+				class:active={page.url.pathname === resolve('/stats')}
 			>
+				Статистика
+			</a>
 
 			<a
 				href={resolve('/about')}
 				class="nav-link"
-				class:active={page.url.pathname === resolve('/about')}>Про проєкт</a
+				class:active={page.url.pathname === resolve('/about')}
 			>
+				Про проєкт
+			</a>
 		</nav>
 	</div>
 
@@ -86,8 +92,10 @@
 						viewBox="0 0 24 24"
 						fill="none"
 						stroke="currentColor"
-						stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line></svg
+						stroke-width="2"
 					>
+						<line x1="5" y1="12" x2="19" y2="12"></line>
+					</svg>
 				</button>
 				<button
 					type="button"

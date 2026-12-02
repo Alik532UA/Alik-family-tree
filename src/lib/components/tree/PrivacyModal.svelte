@@ -53,10 +53,11 @@
 						fill="none"
 						stroke="currentColor"
 						stroke-width="2"
-						><rect x="3" y="11" width="18" height="11" rx="2" ry="2" /><path
-							d="M7 11V7a5 5 0 0 1 10 0v4"
-						/></svg
 					>
+						<rect x="3" y="11" width="18" height="11" rx="2" ry="2" /><path
+							d="M7 11V7a5 5 0 0 1 10 0v4"
+						/>
+					</svg>
 				</div>
 				<div class="modal-title-group">
 					<h3 id="privacy-modal-title" class="modal-title">Сімейний доступ</h3>
@@ -75,8 +76,9 @@
 						fill="none"
 						stroke="currentColor"
 						stroke-width="2.5"
-						><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg
 					>
+						<line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
+					</svg>
 				</button>
 			</div>
 

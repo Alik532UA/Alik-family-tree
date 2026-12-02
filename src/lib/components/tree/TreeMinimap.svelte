@@ -87,8 +87,10 @@
 					viewBox="0 0 24 24"
 					fill="none"
 					stroke="currentColor"
-					stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg
+					stroke-width="2.5"
 				>
+					<polyline points="6 9 12 15 18 9"></polyline>
+				</svg>
 			{:else}
 				<svg
 					width="14"
@@ -96,8 +98,10 @@
 					viewBox="0 0 24 24"
 					fill="none"
 					stroke="currentColor"
-					stroke-width="2.5"><polyline points="18 15 12 9 6 15"></polyline></svg
+					stroke-width="2.5"
 				>
+					<polyline points="18 15 12 9 6 15"></polyline>
+				</svg>
 			{/if}
 		</button>
 	</div>
