@@ -1,11 +1,16 @@
 <script lang="ts">
 	// src/lib/components/tree/TreeCanvas.svelte — Повністю векторне веб-полотно генеалогічного древа
 	import { onMount } from 'svelte';
-	import { familyTreeData, peopleById, type Person, type FamilyUnion } from '$lib/data/familyTree';
-	import { treeViewport } from '$lib/controllers/treeViewport.svelte';
-	import { treeLayout } from '$lib/controllers/treeLayout.svelte';
-	import PersonCard from '$lib/components/tree/PersonCard.svelte';
-	import UnionPill from '$lib/components/tree/UnionPill.svelte';
+	import {
+		familyTreeData,
+		peopleById,
+		type Person,
+		type FamilyUnion
+	} from '#lib/data/familyTree.ts';
+	import { treeViewport } from '#lib/controllers/treeViewport.svelte.ts';
+	import { treeLayout } from '#lib/controllers/treeLayout.svelte.ts';
+	import PersonCard from '#lib/components/tree/PersonCard.svelte';
+	import UnionPill from '#lib/components/tree/UnionPill.svelte';
 
 	let containerEl = $state<HTMLDivElement | null>(null);
 

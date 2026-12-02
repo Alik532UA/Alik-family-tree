@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
-import { FastPersonIndex } from '$lib/services/searchIndex';
-import { cullNodesOutOfViewport } from '$lib/utils/viewportVirtualizer';
-import type { Person } from '$lib/data/familyTree';
+import { FastPersonIndex } from '#lib/services/searchIndex.ts';
+import { cullNodesOutOfViewport } from '#lib/utils/viewportVirtualizer.ts';
+import type { Person } from '#lib/data/familyTree.ts';
 
 const defaultCoords = { x: 0, y: 0, width: 100, height: 60 };
 

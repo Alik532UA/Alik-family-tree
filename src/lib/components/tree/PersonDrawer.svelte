@@ -1,9 +1,9 @@
 <script lang="ts">
 	// src/lib/components/tree/PersonDrawer.svelte
-	import { peopleById, type Person } from '$lib/data/familyTree';
-	import { treeViewport } from '$lib/controllers/treeViewport.svelte';
-	import { privacy } from '$lib/services/privacy.svelte';
-	import { toast } from '$lib/controllers/toast.svelte';
+	import { peopleById, type Person } from '#lib/data/familyTree.ts';
+	import { treeViewport } from '#lib/controllers/treeViewport.svelte.ts';
+	import { privacy } from '#lib/services/privacy.svelte.ts';
+	import { toast } from '#lib/controllers/toast.svelte.ts';
 
 	interface Props {
 		person: Person | null;

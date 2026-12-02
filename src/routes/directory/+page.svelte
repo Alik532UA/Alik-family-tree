@@ -1,9 +1,9 @@
 <script lang="ts">
 	// src/routes/directory/+page.svelte — Каталог родичів
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
 	import { goto } from '$app/navigation';
-	import { familyTreeData, type Person } from '$lib/data/familyTree';
-	import { treeViewport } from '$lib/controllers/treeViewport.svelte';
+	import { familyTreeData, type Person } from '#lib/data/familyTree.ts';
+	import { treeViewport } from '#lib/controllers/treeViewport.svelte.ts';
 
 	let searchQuery = $state<string>('');
 	let selectedBranch = $state<string>('Всі');
@@ -15,6 +15,7 @@
 
 	const filteredPeople = $derived.by<Person[]>(() => {
 		const q = searchQuery.trim().toLowerCase();
+
 		return familyTreeData.people
 			.filter((p) => {
 				const matchesSearch =
@@ -23,7 +24,6 @@
 					p.fullName.toLowerCase().includes(q) ||
 					(p.maidenName && p.maidenName.toLowerCase().includes(q)) ||
 					p.branch.toLowerCase().includes(q);
-
 				const matchesBranch = selectedBranch === 'Всі' || p.branch === selectedBranch;
 				const matchesGen =
 					selectedGeneration === 'Всі' || p.generation === Number(selectedGeneration);
@@ -43,7 +43,7 @@
 
 	function viewOnTree(person: Person) {
 		treeViewport.selectPerson(person.id);
-		goto(`${base}/#person-${person.id}`);
+		goto(resolve(`/#person-${person.id}`));
 	}
 </script>
 
@@ -135,18 +135,16 @@
 						fill="none"
 						stroke="currentColor"
 						stroke-width="2"
-						><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="3" /><line
+					>
+						<circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="3"></circle><line
 							x1="12"
 							y1="2"
 							x2="12"
 							y2="6"
-						/><line x1="12" y1="18" x2="12" y2="22" /><line x1="2" y1="12" x2="6" y2="12" /><line
-							x1="18"
-							y1="12"
-							x2="22"
-							y2="12"
-						/></svg
-					>
+						></line><line x1="12" y1="18" x2="12" y2="22"></line><line x1="2" y1="12" x2="6" y2="12"
+						></line><line x1="18" y1="12" x2="22" y2="12"></line>
+					</svg>
+
 					Показати на древі
 				</button>
 			</div>

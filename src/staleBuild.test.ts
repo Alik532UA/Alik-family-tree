@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { chunkMissing } from '$lib/utils/staleBuild';
-import { sha256 } from '$lib/utils/sha256';
+import { chunkMissing } from '#lib/utils/staleBuild.ts';
+import { sha256 } from '#lib/utils/sha256.ts';
 
 describe('Stale Build & Crypto Utilities (VERSIONING-v10 & SECURITY-v10)', () => {
 	it('identifies chunk loading errors as stale build errors', () => {

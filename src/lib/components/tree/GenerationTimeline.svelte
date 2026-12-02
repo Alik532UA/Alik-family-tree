@@ -1,7 +1,7 @@
 <script lang="ts">
 	// src/lib/components/tree/GenerationTimeline.svelte
-	import { familyTreeData } from '$lib/data/familyTree';
-	import { treeViewport } from '$lib/controllers/treeViewport.svelte';
+	import { familyTreeData } from '#lib/data/familyTree.ts';
+	import { treeViewport } from '#lib/controllers/treeViewport.svelte.ts';
 
 	const generations = [
 		{ gen: 1, label: 'Покоління 1', note: '1800-ті (Алентій)', y: 2 },

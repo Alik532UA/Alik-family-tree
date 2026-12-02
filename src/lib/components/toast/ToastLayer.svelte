@@ -1,6 +1,6 @@
 <script lang="ts">
 	// src/lib/components/toast/ToastLayer.svelte — NOTIFICATIONS § 2.4
-	import { toast } from '$lib/controllers/toast.svelte';
+	import { toast } from '#lib/controllers/toast.svelte.ts';
 	import ToastCard from './ToastCard.svelte';
 </script>
 

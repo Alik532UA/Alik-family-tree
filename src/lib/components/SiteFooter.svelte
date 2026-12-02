@@ -1,6 +1,6 @@
 <script lang="ts">
 	// src/lib/components/SiteFooter.svelte — NOTIFICATIONS § 4.4
-	import { toast } from '$lib/controllers/toast.svelte';
+	import { toast } from '#lib/controllers/toast.svelte.ts';
 
 	const contactEmail = 'alikzapolnov@gmail.com';
 

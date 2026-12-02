@@ -1,7 +1,7 @@
 <script lang="ts">
 	// src/lib/components/scrollbar/ScrollbarContextMenu.svelte — SCROLLBAR § 2.3
-	import { SCROLLBAR_MODES, type ScrollbarMode } from '$lib/config/scrollbarModes';
-	import { scrollbar } from '$lib/controllers/scrollbar.svelte';
+	import { SCROLLBAR_MODES, type ScrollbarMode } from '#lib/config/scrollbarModes.ts';
+	import { scrollbar } from '#lib/controllers/scrollbar.svelte.ts';
 
 	const modeLabels: Record<ScrollbarMode, string> = {
 		wide: 'Автоматично (на широких екранах)',

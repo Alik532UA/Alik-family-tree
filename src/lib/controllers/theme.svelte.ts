@@ -1,7 +1,7 @@
 // src/lib/controllers/theme.svelte.ts — THEME-SWITCHER § 2
 import { createContext } from 'svelte';
-import { browser } from '$app/environment';
-import { storage } from '$lib/services/storage';
+import { browser } from '$app/env';
+import { storage } from '#lib/services/storage.ts';
 import { colorSchemeFor, isTheme, THEME_KEY, THEMES, type Theme } from './colorScheme';
 
 export class ThemeController {

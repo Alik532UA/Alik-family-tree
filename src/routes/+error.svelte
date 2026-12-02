@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
 	import { Home, ArrowLeft } from 'lucide-svelte';
 
 	let status = $derived(page.status || 404);
@@ -24,14 +24,13 @@
 				: 'Виникла проблема під час завантаження генеалогічного дерева. Спробуйте оновити сторінку.'}
 		</p>
 		<div class="error-actions">
-			<a href="{base}/" class="btn btn-primary">
-				<Home size={18} />
-				<span>На головне дерево</span>
-			</a>
-			<button type="button" class="btn btn-secondary" onclick={() => history.back()}>
-				<ArrowLeft size={18} />
-				<span>Назад</span>
-			</button>
+			<a href={resolve('/')} class="btn btn-primary"
+				><Home size={18} /> <span>На головне дерево</span></a
+			>
+
+			<button type="button" class="btn btn-secondary" onclick={() => history.back()}
+				><ArrowLeft size={18} /> <span>Назад</span></button
+			>
 		</div>
 	</div>
 </div>

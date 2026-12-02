@@ -1,7 +1,7 @@
 <script lang="ts">
 	// src/lib/components/tree/PersonCard.svelte — Векторна HTML-картка персони
-	import type { Person } from '$lib/data/familyTree';
-	import type { CardRect } from '$lib/controllers/treeLayout.svelte';
+	import type { Person } from '#lib/data/familyTree.ts';
+	import type { CardRect } from '#lib/controllers/treeLayout.svelte.ts';
 
 	interface Props {
 		person: Person;

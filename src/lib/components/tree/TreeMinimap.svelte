@@ -1,7 +1,7 @@
 <script lang="ts">
 	// src/lib/components/tree/TreeMinimap.svelte — MINIMAP
-	import { base } from '$app/paths';
-	import { treeViewport } from '$lib/controllers/treeViewport.svelte';
+	import { asset } from '$app/paths';
+	import { treeViewport } from '#lib/controllers/treeViewport.svelte.ts';
 
 	let isExpanded = $state<boolean>(true);
 	let isMinimapDragging = $state<boolean>(false);
@@ -87,7 +87,7 @@
 					viewBox="0 0 24 24"
 					fill="none"
 					stroke="currentColor"
-					stroke-width="2.5"><polyline points="6 9 12 15 18 9" /></svg
+					stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg
 				>
 			{:else}
 				<svg
@@ -96,7 +96,7 @@
 					viewBox="0 0 24 24"
 					fill="none"
 					stroke="currentColor"
-					stroke-width="2.5"><polyline points="18 15 12 9 6 15" /></svg
+					stroke-width="2.5"><polyline points="18 15 12 9 6 15"></polyline></svg
 				>
 			{/if}
 		</button>
@@ -114,7 +114,7 @@
 		>
 			<!-- Thumbnail background -->
 			<img
-				src="{base}/svg/family-tree.svg"
+				src={asset('svg/family-tree.svg')}
 				alt="Мініатюра дерева"
 				class="minimap-thumb"
 				width={MINIMAP_WIDTH}

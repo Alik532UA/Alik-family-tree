@@ -1,7 +1,7 @@
 <script lang="ts">
 	// src/lib/components/tree/UnionPill.svelte — Векторна плашка союзу / шлюбу
-	import type { FamilyUnion } from '$lib/data/familyTree';
-	import type { CardRect } from '$lib/controllers/treeLayout.svelte';
+	import type { FamilyUnion } from '#lib/data/familyTree.ts';
+	import type { CardRect } from '#lib/controllers/treeLayout.svelte.ts';
 
 	interface Props {
 		union: FamilyUnion;

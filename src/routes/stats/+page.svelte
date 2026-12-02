@@ -1,6 +1,6 @@
 <script lang="ts">
 	// src/routes/stats/+page.svelte — Статистика та аналітика древа
-	import { familyTreeData } from '$lib/data/familyTree';
+	import { familyTreeData } from '#lib/data/familyTree.ts';
 
 	const meta = familyTreeData.meta;
 	const branches = Object.entries(meta.branchStats).sort((a, b) => b[1] - a[1]);

@@ -1,7 +1,7 @@
 <script lang="ts">
 	// src/lib/components/ThemeMenu.svelte — THEME-SWITCHER § 3.2
-	import { THEMES, type Theme } from '$lib/controllers/colorScheme';
-	import { themeController } from '$lib/controllers/theme.svelte';
+	import { THEMES, type Theme } from '#lib/controllers/colorScheme.ts';
+	import { themeController } from '#lib/controllers/theme.svelte.ts';
 
 	let open = $state<boolean>(false);
 

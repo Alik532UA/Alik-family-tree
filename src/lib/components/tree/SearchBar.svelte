@@ -1,7 +1,7 @@
 <script lang="ts">
 	// src/lib/components/tree/SearchBar.svelte
-	import { familyTreeData, type Person } from '$lib/data/familyTree';
-	import { treeViewport } from '$lib/controllers/treeViewport.svelte';
+	import { familyTreeData, type Person } from '#lib/data/familyTree.ts';
+	import { treeViewport } from '#lib/controllers/treeViewport.svelte.ts';
 
 	let query = $state<string>('');
 	let isOpen = $state<boolean>(false);

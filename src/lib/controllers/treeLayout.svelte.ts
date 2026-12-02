@@ -1,5 +1,5 @@
 // src/lib/controllers/treeLayout.svelte.ts — Поколінно-кластерний рушій розміщення та авто-відступів
-import { familyTreeData, peopleById, type Person } from '$lib/data/familyTree';
+import { familyTreeData, peopleById, type Person } from '#lib/data/familyTree.ts';
 
 export interface CardRect {
 	id: string;

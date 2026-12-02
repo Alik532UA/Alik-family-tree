@@ -3,7 +3,7 @@ import {
 	treeLayout,
 	createOrthogonalPath,
 	createCornerPath
-} from '$lib/controllers/treeLayout.svelte';
+} from '#lib/controllers/treeLayout.svelte.ts';
 
 describe('TreeLayout Controller', () => {
 	it('computes positions for all 183 persons', () => {

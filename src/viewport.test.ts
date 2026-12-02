@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { TreeViewportController } from '$lib/controllers/treeViewport.svelte';
+import { TreeViewportController } from '#lib/controllers/treeViewport.svelte.ts';
 
 describe('Tree Viewport & Navigation Scalability', () => {
 	it('initializes with default canvas dimensions and scale', () => {

@@ -1,6 +1,6 @@
 <script lang="ts">
 	// src/lib/components/scrollbar/PageScrollbar.svelte — SCROLLBAR § 2.3
-	import { scrollbar } from '$lib/controllers/scrollbar.svelte';
+	import { scrollbar } from '#lib/controllers/scrollbar.svelte.ts';
 
 	function handleContextMenu(event: MouseEvent) {
 		event.preventDefault();

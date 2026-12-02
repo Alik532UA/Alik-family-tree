@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
 	import { RefreshCw, Home, AlertTriangle } from 'lucide-svelte';
 
 	interface Props {
@@ -28,7 +28,7 @@
 				<span>Спробувати знову</span>
 			</button>
 
-			<a href={base || '/'} class="action-btn home-link">
+			<a href={resolve('/')} class="action-btn home-link">
 				<Home size={16} aria-hidden="true" />
 				<span>На головну</span>
 			</a>

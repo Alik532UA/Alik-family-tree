@@ -1,4 +1,4 @@
-import type { Person } from '$lib/data/familyTree';
+import type { Person } from '#lib/data/familyTree.ts';
 
 export interface IndexedPerson {
 	id: string;

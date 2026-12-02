@@ -1,6 +1,6 @@
 // src/lib/controllers/treeViewport.svelte.ts
-import { browser } from '$app/environment';
-import { peopleById, type Person, type FamilyUnion } from '$lib/data/familyTree';
+import { browser } from '$app/env';
+import { peopleById, type Person, type FamilyUnion } from '#lib/data/familyTree.ts';
 import { treeLayout } from './treeLayout.svelte';
 
 export class TreeViewportController {
@@ -36,6 +36,7 @@ export class TreeViewportController {
 	/** Fast viewport visibility test with buffer margin for infinite tree scalability */
 	isCardInViewport(x: number, y: number, width: number, height: number, margin = 800): boolean {
 		const bounds = this.visibleBounds;
+
 		return (
 			x + width >= bounds.minX - margin &&
 			x <= bounds.maxX + margin &&

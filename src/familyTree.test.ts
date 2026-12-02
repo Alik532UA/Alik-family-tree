@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { familyTreeData, peopleById } from '$lib/data/familyTree';
+import { familyTreeData, peopleById } from '#lib/data/familyTree.ts';
 
 describe('Family Tree Dataset Integrity', () => {
 	it('contains 183 parsed persons from the archive', () => {

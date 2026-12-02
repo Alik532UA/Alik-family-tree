@@ -1,12 +1,12 @@
 <script lang="ts">
 	// src/routes/+page.svelte — Головна сторінка: інтерактивне полотно генеалогічного древа
 	import { onMount } from 'svelte';
-	import TreeCanvas from '$lib/components/tree/TreeCanvas.svelte';
-	import TreeMinimap from '$lib/components/tree/TreeMinimap.svelte';
-	import TreeLegend from '$lib/components/tree/TreeLegend.svelte';
-	import PersonDrawer from '$lib/components/tree/PersonDrawer.svelte';
-	import GenerationTimeline from '$lib/components/tree/GenerationTimeline.svelte';
-	import { treeViewport } from '$lib/controllers/treeViewport.svelte';
+	import TreeCanvas from '#lib/components/tree/TreeCanvas.svelte';
+	import TreeMinimap from '#lib/components/tree/TreeMinimap.svelte';
+	import TreeLegend from '#lib/components/tree/TreeLegend.svelte';
+	import PersonDrawer from '#lib/components/tree/PersonDrawer.svelte';
+	import GenerationTimeline from '#lib/components/tree/GenerationTimeline.svelte';
+	import { treeViewport } from '#lib/controllers/treeViewport.svelte.ts';
 
 	onMount(() => {
 		// Read hash e.g. #person-OPFhqzpYQ7s1dcnbn2dE-24

@@ -1,11 +1,11 @@
 <script lang="ts">
 	// src/lib/components/SiteHeader.svelte
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
-	import SearchBar from '$lib/components/tree/SearchBar.svelte';
-	import ThemeMenu from '$lib/components/ThemeMenu.svelte';
-	import { treeViewport } from '$lib/controllers/treeViewport.svelte';
-	import { privacy } from '$lib/services/privacy.svelte';
+	import SearchBar from '#lib/components/tree/SearchBar.svelte';
+	import ThemeMenu from '#lib/components/ThemeMenu.svelte';
+	import { treeViewport } from '#lib/controllers/treeViewport.svelte.ts';
+	import { privacy } from '#lib/services/privacy.svelte.ts';
 
 	let isFullscreen = $state<boolean>(false);
 
@@ -30,7 +30,7 @@
 
 <header class="site-header">
 	<div class="header-left">
-		<a href="{base}/" class="logo-link">
+		<a href={resolve('/')} class="logo-link">
 			<span class="logo-icon">🌳</span>
 			<div class="logo-text-group">
 				<span class="logo-title">Alik-family-tree</span>
@@ -39,37 +39,38 @@
 		</a>
 
 		<nav class="nav-links" aria-label="Головна навігація">
-			<a
-				href="{base}/"
-				class="nav-link"
-				class:active={page.url.pathname === `${base}/` || page.url.pathname === base}
+			<a href={resolve('/')} class="nav-link" class:active={page.url.pathname === resolve('/')}
+				>Древо</a
 			>
-				Древо
-			</a>
+
 			<a
-				href="{base}/directory"
+				href={resolve('/directory')}
 				class="nav-link"
-				class:active={page.url.pathname === `${base}/directory`}
+				class:active={page.url.pathname === resolve('/directory')}>Каталог</a
 			>
-				Каталог
-			</a>
-			<a href="{base}/stats" class="nav-link" class:active={page.url.pathname === `${base}/stats`}>
-				Статистика
-			</a>
-			<a href="{base}/about" class="nav-link" class:active={page.url.pathname === `${base}/about`}>
-				Про проєкт
-			</a>
+
+			<a
+				href={resolve('/stats')}
+				class="nav-link"
+				class:active={page.url.pathname === resolve('/stats')}>Статистика</a
+			>
+
+			<a
+				href={resolve('/about')}
+				class="nav-link"
+				class:active={page.url.pathname === resolve('/about')}>Про проєкт</a
+			>
 		</nav>
 	</div>
 
 	<div class="header-center">
-		{#if page.url.pathname === `${base}/` || page.url.pathname === base}
+		{#if page.url.pathname === resolve('/')}
 			<SearchBar />
 		{/if}
 	</div>
 
 	<div class="header-right">
-		{#if page.url.pathname === `${base}/` || page.url.pathname === base}
+		{#if page.url.pathname === resolve('/')}
 			<!-- Zoom controls toolbar -->
 			<div class="zoom-toolbar" role="toolbar" aria-label="Масштабування полотна">
 				<button
@@ -85,7 +86,7 @@
 						viewBox="0 0 24 24"
 						fill="none"
 						stroke="currentColor"
-						stroke-width="2"><line x1="5" y1="12" x2="19" y2="12" /></svg
+						stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line></svg
 					>
 				</button>
 				<button
@@ -110,8 +111,9 @@
 						fill="none"
 						stroke="currentColor"
 						stroke-width="2"
-						><line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" /></svg
 					>
+						<line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line>
+					</svg>
 				</button>
 				<button
 					type="button"
@@ -127,10 +129,11 @@
 						fill="none"
 						stroke="currentColor"
 						stroke-width="2"
-						><path
-							d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"
-						/></svg
 					>
+						<path
+							d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"
+						></path>
+					</svg>
 				</button>
 			</div>
 		{/if}
@@ -156,10 +159,11 @@
 					fill="none"
 					stroke="currentColor"
 					stroke-width="2"
-					><rect x="3" y="11" width="18" height="11" rx="2" ry="2" /><path
-						d="M7 11V7a5 5 0 0 1 9.9-1"
-					/></svg
 				>
+					<rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path
+						d="M7 11V7a5 5 0 0 1 9.9-1"
+					></path>
+				</svg>
 			{:else}
 				<svg
 					width="16"
@@ -168,10 +172,11 @@
 					fill="none"
 					stroke="currentColor"
 					stroke-width="2"
-					><rect x="3" y="11" width="18" height="11" rx="2" ry="2" /><path
-						d="M7 11V7a5 5 0 0 1 10 0v4"
-					/></svg
 				>
+					<rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path
+						d="M7 11V7a5 5 0 0 1 10 0v4"
+					></path>
+				</svg>
 			{/if}
 		</button>
 
@@ -190,10 +195,11 @@
 				fill="none"
 				stroke="currentColor"
 				stroke-width="2"
-				><path
-					d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"
-				/></svg
 			>
+				<path
+					d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"
+				></path>
+			</svg>
 		</button>
 
 		<!-- Theme Menu -->

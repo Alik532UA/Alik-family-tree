@@ -1,7 +1,7 @@
 <script lang="ts">
 	// src/lib/components/tree/PrivacyModal.svelte
-	import { privacy } from '$lib/services/privacy.svelte';
-	import { toast } from '$lib/controllers/toast.svelte';
+	import { privacy } from '#lib/services/privacy.svelte.ts';
+	import { toast } from '#lib/controllers/toast.svelte.ts';
 
 	let pinInput = $state<string>('');
 	let hasError = $state<boolean>(false);

@@ -1,6 +1,6 @@
 <script lang="ts">
 	// src/lib/components/tree/TreeLegend.svelte — Легенда та налаштування відображення
-	import { treeViewport } from '$lib/controllers/treeViewport.svelte';
+	import { treeViewport } from '#lib/controllers/treeViewport.svelte.ts';
 
 	let isExpanded = $state<boolean>(false);
 </script>

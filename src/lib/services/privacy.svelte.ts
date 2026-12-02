@@ -1,5 +1,5 @@
 import { sessionStore } from './storage';
-import { sha256 } from '$lib/utils/sha256';
+import { sha256 } from '#lib/utils/sha256.ts';
 
 const PRIVACY_KEY = 'family_unlocked';
 

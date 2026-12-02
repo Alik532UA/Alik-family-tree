@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { THEMES, SCHEME, isTheme, colorSchemeFor } from '$lib/controllers/colorScheme';
+import { THEMES, SCHEME, isTheme, colorSchemeFor } from '#lib/controllers/colorScheme.ts';
 
 describe('Theme Controller Constants', () => {
 	it('defines 5 product themes including sepia, meadow, sky', () => {

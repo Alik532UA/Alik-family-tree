@@ -1,6 +1,6 @@
 <script lang="ts">
 	// src/lib/components/toast/ToastCard.svelte — NOTIFICATIONS § 2
-	import type { ToastItem } from '$lib/controllers/toast.svelte';
+	import type { ToastItem } from '#lib/controllers/toast.svelte.ts';
 
 	interface Props {
 		item: ToastItem;

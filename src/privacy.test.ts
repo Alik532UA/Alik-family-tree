@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { sha256 } from '$lib/utils/sha256';
-import { privacy } from '$lib/services/privacy.svelte';
+import { sha256 } from '#lib/utils/sha256.ts';
+import { privacy } from '#lib/services/privacy.svelte.ts';
 
 describe('Privacy & Passcode Verification', () => {
 	beforeEach(() => {

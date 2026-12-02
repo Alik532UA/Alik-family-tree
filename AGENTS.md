@@ -26,7 +26,7 @@
    - Використовувати виключно `$state`, `$derived`, `$props`, `$effect`, сніпети (`{#snippet ...}`).
 2. **Сховище та ізоляція:**
    - Префікси: `alik_tree_` (prod), `alik_tree_dev_` (dev).
-   - Пряме звернення до `localStorage` повз узгоджений фасад `$lib/services/storage.ts` заборонено (STORAGE-NAMESPACE-v10).
+   - Пряме звернення до `localStorage` повз узгоджений фасад `#lib/services/storage.ts` заборонено (STORAGE-NAMESPACE-v10).
 3. **Безпека (CSP & XSS):**
    - Усі інлайн-скрипти автоматично хешуються SHA-256 у `svelte.config.js`. Інваріант контролює тест `src/csp-hash.test.ts`.
    - Заборонено небезпечне використання `{@html}` без санітизації (контролюється `src/security.test.ts`).

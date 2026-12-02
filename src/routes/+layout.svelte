@@ -3,20 +3,20 @@
 	import '../app.css';
 	import { beforeNavigate } from '$app/navigation';
 	import { updated } from '$app/state';
-	import SiteHeader from '$lib/components/SiteHeader.svelte';
-	import SiteFooter from '$lib/components/SiteFooter.svelte';
-	import ToastLayer from '$lib/components/toast/ToastLayer.svelte';
-	import PrivacyModal from '$lib/components/tree/PrivacyModal.svelte';
-	import PageScrollbar from '$lib/components/scrollbar/PageScrollbar.svelte';
-	import ScrollbarContextMenu from '$lib/components/scrollbar/ScrollbarContextMenu.svelte';
-	import ErrorFallback from '$lib/components/ErrorFallback.svelte';
-	import { themeFirstFrame } from '$lib/controllers/colorScheme';
-	import { setTheme, themeController } from '$lib/controllers/theme.svelte';
-	import { scrollbar } from '$lib/controllers/scrollbar.svelte';
-	import { firstFrame } from '$lib/config/scrollbarModes';
-	import { STORAGE_PREFIX } from '$lib/services/storagePrefix';
-	import { logService } from '$lib/services/logService.svelte';
-	import { freshLoad } from '$lib/utils/staleBuild';
+	import SiteHeader from '#lib/components/SiteHeader.svelte';
+	import SiteFooter from '#lib/components/SiteFooter.svelte';
+	import ToastLayer from '#lib/components/toast/ToastLayer.svelte';
+	import PrivacyModal from '#lib/components/tree/PrivacyModal.svelte';
+	import PageScrollbar from '#lib/components/scrollbar/PageScrollbar.svelte';
+	import ScrollbarContextMenu from '#lib/components/scrollbar/ScrollbarContextMenu.svelte';
+	import ErrorFallback from '#lib/components/ErrorFallback.svelte';
+	import { themeFirstFrame } from '#lib/controllers/colorScheme.ts';
+	import { setTheme, themeController } from '#lib/controllers/theme.svelte.ts';
+	import { scrollbar } from '#lib/controllers/scrollbar.svelte.ts';
+	import { firstFrame } from '#lib/config/scrollbarModes.ts';
+	import { STORAGE_PREFIX } from '#lib/services/storagePrefix.ts';
+	import { logService } from '#lib/services/logService.svelte.ts';
+	import { freshLoad } from '#lib/utils/staleBuild.ts';
 	import type { LayoutProps } from './$types';
 
 	let { children }: LayoutProps = $props();
@@ -28,6 +28,7 @@
 
 	// Stale build auto-reload (VERSIONING-v10 § 6)
 	beforeNavigate((navigation) => {
+		if (navigation.shallow && navigation.type === 'goto') return;
 		if (!updated.current || navigation.willUnload || !navigation.to?.url) return;
 		logService.info('app', 'new build - full navigation', { to: navigation.to.url.pathname });
 		navigation.cancel();

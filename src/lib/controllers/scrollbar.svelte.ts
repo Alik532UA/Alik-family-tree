@@ -1,7 +1,7 @@
 // src/lib/controllers/scrollbar.svelte.ts — SCROLLBAR § 2.1
-import { browser } from '$app/environment';
-import { storage } from '$lib/services/storage';
-import { DEFAULT_MODE, SCROLLBAR_KEY, type ScrollbarMode } from '$lib/config/scrollbarModes';
+import { browser } from '$app/env';
+import { storage } from '#lib/services/storage.ts';
+import { DEFAULT_MODE, SCROLLBAR_KEY, type ScrollbarMode } from '#lib/config/scrollbarModes.ts';
 
 class ScrollbarController {
 	mode = $state<ScrollbarMode>(DEFAULT_MODE);

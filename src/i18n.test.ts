@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { translations, getTranslations } from '$lib/i18n/translations';
+import { translations, getTranslations } from '#lib/i18n/translations.ts';
 
 describe('i18n & Localization Invariants (I18N-v10)', () => {
 	it('provides valid dictionaries for both uk and en locales', () => {

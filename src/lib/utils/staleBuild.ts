@@ -1,4 +1,4 @@
-import { sessionStore } from '$lib/services/storage';
+import { sessionStore } from '#lib/services/storage.ts';
 
 /**
  * Recognizes system messages for missing dynamic chunks after deploy (VERSIONING-v10 § 6).
