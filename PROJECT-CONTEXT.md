@@ -42,7 +42,7 @@
 | Застосунок       | Середовище  | Префікс          |
 | ---------------- | ----------- | ---------------- |
 | Alik-family-tree | production  | `alik_tree_`     |
-| Alik-family-tree | development | `alik_tree_dev_` |
+| Alik-family-tree | development | `alik_tree-dev_` |
 
 ### Реєстр ключів сховища
 
@@ -51,6 +51,13 @@
 | `theme`             | `alik_tree_theme`                     | Активна кольорова тема                  | `'light'`, `'dark'`, `'sepia'`, `'meadow'`, `'sky'` |
 | `scrollbar_mode`    | `alik_tree_scrollbar_mode`            | Режим смуги прокрутки                   | `'native'`, `'hidden'`, `'custom'`                  |
 | `family_unlocked`   | `alik_tree_family_unlocked` (session) | Доступ до приватних даних живих родичів | `'true'` (у session storage)                        |
+| `staleReload`       | `alik_tree_staleReload` (session)     | Захист від повторного перезавантаження  | URL поточної сторінки                               |
+
+Development keys use `alik_tree-dev_<key>`. A copy-only migration moves the known
+legacy dev keys from `alik_tree_dev_` without removing the originals or replacing
+already-existing destination values. The inline first-frame scripts in `src/app.html`
+read only the metadata-provided, already-prefixed keys to prevent theme/scrollbar flash;
+all application logic uses the storage facade.
 
 ---
 

@@ -1,17 +1,24 @@
 import { describe, it, expect } from 'vitest';
-import { STORAGE_PREFIX, scopedKey } from '#lib/services/storagePrefix.ts';
+import {
+	getStoragePrefix,
+	STORAGE_PREFIX,
+	scopedKey,
+	STORAGE_ENV
+} from '#lib/services/storagePrefix.ts';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
 describe('Security & Storage Isolation (SECURITY-v10 & STORAGE-NAMESPACE-v10)', () => {
 	it('storage prefix is unique and ends with an underscore', () => {
-		expect(STORAGE_PREFIX).toBe('alik_tree_');
+		expect(getStoragePrefix('dev')).toBe('alik_tree-dev_');
+		expect(getStoragePrefix('dev').startsWith(getStoragePrefix('prod'))).toBe(false);
+		expect(STORAGE_PREFIX).toBe(getStoragePrefix(STORAGE_ENV));
 		expect(STORAGE_PREFIX.endsWith('_')).toBe(true);
 	});
 
 	it('scopedKey properly applies prefix', () => {
-		expect(scopedKey('theme')).toBe('alik_tree_theme');
-		expect(scopedKey('custom')).toBe('alik_tree_custom');
+		expect(scopedKey('theme')).toBe(`${STORAGE_PREFIX}theme`);
+		expect(scopedKey('custom')).toBe(`${STORAGE_PREFIX}custom`);
 	});
 
 	it('no unescaped {@html} tags in svelte components except permitted icons', () => {

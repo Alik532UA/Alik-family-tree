@@ -2,7 +2,7 @@
 	"name": "alik-family-tree",
 	"description": "Інтерактивне генеалогічне древо родини",
 	"private": true,
-	"version": "1.0.6",
+	"version": "1.0.7",
 	"type": "module",
 	"engines": {
 		"node": ">=24"
