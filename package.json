@@ -52,6 +52,6 @@
 		"#lib/*": "./src/lib/*"
 	},
 	"dependencies": {
-		"@lucide/svelte": "^1.86.0"
+		"@lucide/svelte": "^1.91.0"
 	}
 }
