@@ -104,7 +104,7 @@
 		color: #ffffff;
 		padding: 10px 16px;
 		border-radius: 8px;
-		font-weight: 700;
+		font-weight: 600;
 		text-decoration: none;
 		z-index: 99999;
 		transition: top 0.2s ease;

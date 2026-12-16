@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { Calendar } from '@lucide/svelte';
 	// src/lib/components/tree/PersonDrawer.svelte
 	import { peopleById, type Person } from '#lib/data/familyTree.ts';
 	import { treeViewport } from '#lib/controllers/treeViewport.svelte.ts';
@@ -99,7 +100,7 @@
 					{/if}
 					{#if person.dates}
 						<div class="person-dates-badge">
-							🗓️ Роки життя: <strong>{person.dates}</strong>
+							<Calendar size={16} strokeWidth={1.5} aria-hidden="true" /> Роки життя: <strong>{person.dates}</strong>
 						</div>
 					{/if}
 					{#if person.fullName !== person.name}
@@ -353,7 +354,7 @@
 
 	.branch-pill {
 		font-size: 11px;
-		font-weight: 700;
+		font-weight: 600;
 		padding: 2px 8px;
 		border-radius: 12px;
 		background: var(--color-accent);
@@ -424,7 +425,7 @@
 
 	.person-name {
 		font-size: 18px;
-		font-weight: 700;
+		font-weight: 600;
 		margin: 0 0 4px;
 		line-height: 1.3;
 	}
@@ -532,8 +533,8 @@
 
 	.rel-group-title {
 		font-size: 12px;
-		font-weight: 700;
-		text-transform: uppercase;
+		font-weight: 600;
+		text-transform: none;
 		letter-spacing: 0.05em;
 		color: var(--color-text-muted);
 	}

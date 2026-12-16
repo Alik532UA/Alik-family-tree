@@ -40,7 +40,7 @@
 	<!-- Hover Tooltip -->
 	{#if isHovered}
 		<div class="union-floating-tooltip">
-			<div class="tooltip-title">💍 Союз: {union.spouseNames.join(' + ') || 'Шлюб'}</div>
+			<div class="tooltip-title">Союз: {union.spouseNames.join(' + ') || 'Шлюб'}</div>
 			<div class="tooltip-children">
 				{#if union.childrenNames.length > 0}
 					Діти ({union.childrenNames.length}): {union.childrenNames.join(', ')}
@@ -111,7 +111,7 @@
 	}
 
 	.tooltip-title {
-		font-weight: 700;
+		font-weight: 600;
 		color: #fef08a;
 		margin-bottom: 2px;
 	}

@@ -126,8 +126,8 @@
 
 	.legend-title {
 		font-size: 11px;
-		font-weight: 700;
-		text-transform: uppercase;
+		font-weight: 600;
+		text-transform: none;
 		letter-spacing: 0.05em;
 		color: var(--color-text-muted);
 	}

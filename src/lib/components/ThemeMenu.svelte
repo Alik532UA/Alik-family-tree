@@ -183,7 +183,7 @@
 
 	.theme-title {
 		font-size: 11px;
-		text-transform: uppercase;
+		text-transform: none;
 		letter-spacing: 0.05em;
 		color: var(--color-text-muted);
 		padding: 4px 8px 6px;

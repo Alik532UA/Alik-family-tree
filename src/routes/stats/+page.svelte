@@ -127,7 +127,7 @@
 
 	.page-title {
 		font-size: 24px;
-		font-weight: 800;
+		font-weight: 600;
 		margin: 0 0 6px;
 	}
 
@@ -156,13 +156,13 @@
 	.kpi-label {
 		font-size: 12px;
 		font-weight: 600;
-		text-transform: uppercase;
+		text-transform: none;
 		color: var(--color-text-muted);
 	}
 
 	.kpi-value {
 		font-size: 32px;
-		font-weight: 800;
+		font-weight: 600;
 		color: var(--color-accent);
 		line-height: 1.1;
 	}
@@ -184,7 +184,7 @@
 
 	.section-title {
 		font-size: 16px;
-		font-weight: 700;
+		font-weight: 600;
 		margin: 0;
 	}
 
@@ -256,13 +256,13 @@
 
 	.ancestor-gen {
 		font-size: 11px;
-		font-weight: 700;
+		font-weight: 600;
 		color: var(--color-accent);
 	}
 
 	.ancestor-name {
 		font-size: 15px;
-		font-weight: 700;
+		font-weight: 600;
 		margin: 0;
 	}
 

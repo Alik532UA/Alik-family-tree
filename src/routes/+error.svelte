@@ -65,7 +65,7 @@
 	.error-badge {
 		display: inline-block;
 		font-size: 2.75rem;
-		font-weight: 800;
+		font-weight: 600;
 		color: var(--color-primary, #3b82f6);
 		margin-bottom: 12px;
 		line-height: 1;
@@ -73,7 +73,7 @@
 
 	.error-title {
 		font-size: 1.5rem;
-		font-weight: 700;
+		font-weight: 600;
 		margin: 0 0 12px;
 		color: var(--color-text-main, #0f172a);
 	}

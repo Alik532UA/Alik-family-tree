@@ -168,7 +168,7 @@
 
 	.page-title {
 		font-size: 24px;
-		font-weight: 800;
+		font-weight: 600;
 		margin: 0 0 6px;
 	}
 
@@ -263,7 +263,7 @@
 
 	.branch-tag {
 		font-size: 11px;
-		font-weight: 700;
+		font-weight: 600;
 		padding: 2px 8px;
 		border-radius: 10px;
 		background: var(--color-accent);
@@ -282,7 +282,7 @@
 
 	.card-name {
 		font-size: 16px;
-		font-weight: 700;
+		font-weight: 600;
 		margin: 0;
 		line-height: 1.3;
 	}

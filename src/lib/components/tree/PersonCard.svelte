@@ -158,7 +158,7 @@
 	}
 
 	.first-name {
-		font-weight: 700;
+		font-weight: 600;
 		font-size: 11.5px;
 	}
 
@@ -253,7 +253,7 @@
 		padding: 1px 7px;
 		border-radius: 9px;
 		font-size: 9.5px;
-		font-weight: 700;
+		font-weight: 600;
 		letter-spacing: 0.02em;
 		color: #ffffff;
 		border: 1px solid rgba(255, 255, 255, 0.4);

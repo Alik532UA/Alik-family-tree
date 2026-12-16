@@ -1,3 +1,7 @@
+<script lang="ts">
+	import { BookOpen, Lock } from '@lucide/svelte';
+</script>
+
 <svelte:head>
 	<title>Про проєкт | Alik-family-tree</title>
 	<meta
@@ -15,7 +19,7 @@
 	</div>
 
 	<div class="about-card">
-		<h2 class="card-title">📖 Історія та першоджерела</h2>
+		<h2 class="card-title"><BookOpen size={18} strokeWidth={1.5} aria-hidden="true" /> Історія та першоджерела</h2>
 		<p class="card-text">
 			Цей проєкт створено для збереження, дослідження та інтерактивного перегляду багатопоколінного
 			генеалогічного архіву. Основою системи є деталізована векторна діаграма роду (версія <code>
@@ -30,7 +34,7 @@
 	</div>
 
 	<div class="about-card">
-		<h2 class="card-title">🔒 Приватність та захист даних</h2>
+		<h2 class="card-title"><Lock size={18} strokeWidth={1.5} aria-hidden="true" /> Приватність та захист даних</h2>
 		<p class="card-text">
 			Згідно з етичними стандартами сучасної генеалогії, сайт реалізує концепцію «Розумної
 			приватності»:
@@ -110,7 +114,7 @@
 
 	.page-title {
 		font-size: 24px;
-		font-weight: 800;
+		font-weight: 600;
 		margin: 0 0 6px;
 	}
 
@@ -132,7 +136,7 @@
 
 	.card-title {
 		font-size: 16px;
-		font-weight: 700;
+		font-weight: 600;
 		margin: 0;
 	}
 

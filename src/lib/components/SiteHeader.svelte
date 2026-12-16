@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { TreeDeciduous } from '@lucide/svelte';
 	// src/lib/components/SiteHeader.svelte
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
@@ -31,7 +32,7 @@
 <header class="site-header">
 	<div class="header-left">
 		<a href={resolve('/')} class="logo-link">
-			<span class="logo-icon">🌳</span>
+			<span class="logo-icon"><TreeDeciduous size={20} strokeWidth={1.5} aria-hidden="true" /></span>
 			<div class="logo-text-group">
 				<span class="logo-title">Alik-family-tree</span>
 				<span class="logo-version">v2023.02.05</span>
@@ -252,7 +253,7 @@
 
 	.logo-title {
 		font-size: 15px;
-		font-weight: 700;
+		font-weight: 600;
 		letter-spacing: -0.02em;
 	}
 

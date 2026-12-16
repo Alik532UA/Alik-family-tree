@@ -190,7 +190,7 @@
 
 	.modal-title {
 		font-size: 16px;
-		font-weight: 700;
+		font-weight: 600;
 		margin: 0;
 	}
 

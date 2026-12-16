@@ -80,7 +80,7 @@
 
 	.error-title {
 		font-size: 1.3rem;
-		font-weight: 700;
+		font-weight: 600;
 		margin: 0 0 0.5rem;
 	}
 

@@ -97,7 +97,7 @@
 		border-radius: 50%;
 		background: rgba(0, 0, 0, 0.1);
 		font-size: 10px;
-		font-weight: 700;
+		font-weight: 600;
 	}
 
 	.gen-step-btn.active .gen-num {

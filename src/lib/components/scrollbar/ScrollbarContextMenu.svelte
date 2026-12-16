@@ -96,7 +96,7 @@
 	.menu-header {
 		font-size: 11px;
 		font-weight: 600;
-		text-transform: uppercase;
+		text-transform: none;
 		color: var(--color-text-muted);
 		padding: 4px 8px;
 	}

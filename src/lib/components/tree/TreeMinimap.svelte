@@ -157,7 +157,7 @@
 		padding: 6px 10px;
 		font-size: 11px;
 		font-weight: 600;
-		text-transform: uppercase;
+		text-transform: none;
 		letter-spacing: 0.05em;
 		color: var(--color-text-muted);
 		background: var(--color-surface-hover);

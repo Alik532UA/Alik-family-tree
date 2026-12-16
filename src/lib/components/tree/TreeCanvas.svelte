@@ -303,7 +303,7 @@
 
 	.timeline-1975-text {
 		font-size: 11px;
-		font-weight: 700;
+		font-weight: 600;
 		fill: var(--color-text-muted);
 		opacity: 0.6;
 		letter-spacing: 0.08em;
