@@ -19,7 +19,9 @@
 	</div>
 
 	<div class="about-card">
-		<h2 class="card-title"><BookOpen size={18} strokeWidth={1.5} aria-hidden="true" /> Історія та першоджерела</h2>
+		<h2 class="card-title">
+			<BookOpen size={18} strokeWidth={1.5} aria-hidden="true" /> Історія та першоджерела
+		</h2>
 		<p class="card-text">
 			Цей проєкт створено для збереження, дослідження та інтерактивного перегляду багатопоколінного
 			генеалогічного архіву. Основою системи є деталізована векторна діаграма роду (версія <code>
@@ -34,7 +36,9 @@
 	</div>
 
 	<div class="about-card">
-		<h2 class="card-title"><Lock size={18} strokeWidth={1.5} aria-hidden="true" /> Приватність та захист даних</h2>
+		<h2 class="card-title">
+			<Lock size={18} strokeWidth={1.5} aria-hidden="true" /> Приватність та захист даних
+		</h2>
 		<p class="card-text">
 			Згідно з етичними стандартами сучасної генеалогії, сайт реалізує концепцію «Розумної
 			приватності»:

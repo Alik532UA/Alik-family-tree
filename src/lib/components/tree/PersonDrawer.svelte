@@ -100,7 +100,8 @@
 					{/if}
 					{#if person.dates}
 						<div class="person-dates-badge">
-							<Calendar size={16} strokeWidth={1.5} aria-hidden="true" /> Роки життя: <strong>{person.dates}</strong>
+							<Calendar size={16} strokeWidth={1.5} aria-hidden="true" /> Роки життя:
+							<strong>{person.dates}</strong>
 						</div>
 					{/if}
 					{#if person.fullName !== person.name}
