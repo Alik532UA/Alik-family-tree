@@ -28,7 +28,7 @@
 		"data:parse": "node scripts/parse-family-tree.mjs"
 	},
 	"devDependencies": {
-		"@playwright/test": "^1.65.2",
+		"@playwright/test": "^1.66.0",
 		"@sveltejs/adapter-static": "^4.0.1",
 		"@sveltejs/kit": "^3.4.1",
 		"@sveltejs/vite-plugin-svelte": "^7.3.2",
